@@ -30,6 +30,7 @@ return {
       filetypes = { "html", "templ" },
     })
 
+    opts.servers.cssls = opts.servers.cssls or {}
     opts.servers.emmet_language_server = opts.servers.emmet_language_server or {}
     opts.servers.tailwindcss = opts.servers.tailwindcss or {}
     opts.servers.tailwindcss.settings = vim.tbl_deep_extend("force", opts.servers.tailwindcss.settings or {}, {
